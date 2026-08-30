@@ -1,0 +1,4 @@
+Replace this file with your actual resume PDF named: God_Son_Resume.pdf
+
+Current placeholder — add PDF here:
+assets/resume/God_Son_Resume.pdf
